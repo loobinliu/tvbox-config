@@ -1650,17 +1650,6 @@
       "url": "https://www.pangujiexi.cc/jiexi.php?url="
     },
     {
-      "ext": {
-        "header": {
-          "Accept": "*/*",
-          "Origin": "https://jx.xmflv.com"
-        }
-      },
-      "name": "虎斑XM",
-      "type": 0,
-      "url": "https://wpsseo.cn/player/?id="
-    },
-    {
       "name": "👉测试解析👈",
       "type": 1,
       "url": "http://php.xuan666.icu/高兴/api8.php?url=",
@@ -1681,31 +1670,19 @@
       "url": "https://play.fositv.com/?url="
     },
     {
-      "name": "蓝光速解②",
+      "name": "组4K·C",
       "type": 1,
-      "url": "http://jx.wuleiyun.com/api/?key=QKFoRFrnfBOayqwhn8&url=",
-      "ext": {
-        "flag": [
-          "qq",
-          "腾讯",
-          "qiyi",
-          "爱奇艺",
-          "奇异",
-          "iqiyi",
-          "youku",
-          "优酷",
-          "bilibili",
-          "哔哩哔哩",
-          "yk",
-          "mgtv",
-          "芒果"
-        ]
-      }
+      "url": "https://vip1.123jx.vip/api/?key=f60311e9bc7c1eac9dcaf5e336647b65&url="
     },
     {
-      "name": "官方",
+      "name": "组4K·P",
       "type": 1,
-      "url": "https://google.com/api/?url="
+      "url": "https://jx.meilinvps.com/api/?key=7dba17e4cc9b887faf7afaf9a20fd391&url="
+    },
+    {
+      "name": "官方·达嘎",
+      "type": 0,
+      "url": "https://www.daga.cc/vip1/?url="
     }
   ],
   "ad": [
@@ -1737,8 +1714,8 @@
   "tihuan": [
     "cnzz.com"
   ],
-  "version": "2026-12-12-b5",
-  "updated_at": "2026-12-12T18:06:40+08:00",
+  "version": "2026-12-13-b1",
+  "updated_at": "2026-12-13T15:58:37+08:00",
   "sites": [
     {
       "key": "金鷹网",
@@ -1803,20 +1780,6 @@
       "_type": "综合-采集站"
     },
     {
-      "api": "http://by.bfzyapi.com/api.php/provide/vod/",
-      "key": "16952cefcaeeda11b0bae2529a576e12",
-      "name": "11-暴风",
-      "type": 1,
-      "group": "综合-采集站",
-      "searchable": 1,
-      "_health": "healthy",
-      "_checked_at": "2026-09-30T01:53:05",
-      "_latency_ms": 776,
-      "_level": "L3",
-      "_source": null,
-      "_type": "综合-采集站"
-    },
-    {
       "key": "大众-2",
       "name": "大众",
       "type": 1,
@@ -1828,6 +1791,20 @@
       "_health": "healthy",
       "_checked_at": "2026-10-12T00:17:29",
       "_latency_ms": 636,
+      "_level": "L3",
+      "_source": null,
+      "_type": "综合-采集站"
+    },
+    {
+      "api": "http://by.bfzyapi.com/api.php/provide/vod/",
+      "key": "16952cefcaeeda11b0bae2529a576e12",
+      "name": "11-暴风",
+      "type": 1,
+      "group": "综合-采集站",
+      "searchable": 1,
+      "_health": "healthy",
+      "_checked_at": "2026-09-30T01:53:05",
+      "_latency_ms": 776,
       "_level": "L3",
       "_source": null,
       "_type": "综合-采集站"
@@ -1845,22 +1822,6 @@
       "_health": "healthy",
       "_checked_at": "2026-09-30T01:53:05",
       "_latency_ms": 775,
-      "_level": "L3",
-      "_source": null,
-      "_type": "综合-采集站"
-    },
-    {
-      "key": "巨量",
-      "name": "巨量",
-      "type": 1,
-      "api": "https://api.juliang.live/api/provide/vod/?ac=detail",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "综合-采集站",
-      "_health": "healthy",
-      "_checked_at": "2026-09-28T02:06:31",
-      "_latency_ms": 2148,
       "_level": "L3",
       "_source": null,
       "_type": "综合-采集站"
@@ -1898,17 +1859,17 @@
       "_type": "综合-采集站"
     },
     {
-      "key": "非凡影视-2",
-      "name": "[590ms|5] 非凡影视",
-      "type": 0,
-      "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
+      "key": "巨量",
+      "name": "巨量",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod/?ac=detail",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "group": "综合-采集站",
       "_health": "healthy",
-      "_checked_at": "2026-09-30T01:53:05",
-      "_latency_ms": 1105,
+      "_checked_at": "2026-09-28T02:06:31",
+      "_latency_ms": 2148,
       "_level": "L3",
       "_source": null,
       "_type": "综合-采集站"
@@ -1942,6 +1903,22 @@
       "_health": "healthy",
       "_checked_at": "2026-10-02T03:14:24",
       "_latency_ms": 956,
+      "_level": "L3",
+      "_source": null,
+      "_type": "综合-采集站"
+    },
+    {
+      "key": "非凡影视-2",
+      "name": "[590ms|5] 非凡影视",
+      "type": 0,
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "综合-采集站",
+      "_health": "healthy",
+      "_checked_at": "2026-09-30T01:53:05",
+      "_latency_ms": 1105,
       "_level": "L3",
       "_source": null,
       "_type": "综合-采集站"
@@ -2111,6 +2088,22 @@
       "_type": "综合-采集站"
     },
     {
+      "key": "wujincc",
+      "name": "无尽CC",
+      "api": "https://api.wujinapi.cc/api.php/provide/vod",
+      "type": 1,
+      "searchable": 0,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "综合-采集站",
+      "_health": "healthy",
+      "_checked_at": "2026-12-11T09:48:54",
+      "_latency_ms": 621,
+      "_level": "L3",
+      "_source": null,
+      "_type": "综合-采集站"
+    },
+    {
       "key": "iQIYI采集网",
       "name": "iQIYI｜采集",
       "type": 1,
@@ -2179,17 +2172,38 @@
       "_type": "综合-采集站"
     },
     {
-      "key": "wujincc",
-      "name": "无尽CC",
-      "api": "https://api.wujinapi.cc/api.php/provide/vod",
+      "key": "csp_sp_龙门动漫",
+      "name": "爬虫┃龙门动漫",
       "type": 1,
-      "searchable": 0,
+      "api": "https://api.maoyanapi.top/api.php/provide/vod/",
+      "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
+      "categories": [
+        "国产动漫",
+        "里番动漫",
+        "日韩动漫",
+        "欧美动漫"
+      ],
       "group": "综合-采集站",
       "_health": "healthy",
-      "_checked_at": "2026-12-11T09:48:54",
-      "_latency_ms": 621,
+      "_checked_at": "2026-12-13T08:02:36",
+      "_latency_ms": 361,
+      "_level": "L3",
+      "_source": null,
+      "_type": "综合-采集站"
+    },
+    {
+      "key": "OK资源-2",
+      "name": "[322ms|我的] OK资源",
+      "type": 0,
+      "api": "http://api.okzyw.net/api.php/provide/vod/from/okm3u8/at/xml",
+      "searchable": 0,
+      "quickSearch": 1,
+      "group": "综合-采集站",
+      "_health": "healthy",
+      "_checked_at": "2026-09-30T01:53:05",
+      "_latency_ms": 821,
       "_level": "L3",
       "_source": null,
       "_type": "综合-采集站"
@@ -2243,21 +2257,6 @@
       "_type": "综合-采集站"
     },
     {
-      "key": "OK资源-2",
-      "name": "[322ms|我的] OK资源",
-      "type": 0,
-      "api": "http://api.okzyw.net/api.php/provide/vod/from/okm3u8/at/xml",
-      "searchable": 0,
-      "quickSearch": 1,
-      "group": "综合-采集站",
-      "_health": "healthy",
-      "_checked_at": "2026-09-30T01:53:05",
-      "_latency_ms": 821,
-      "_level": "L3",
-      "_source": null,
-      "_type": "综合-采集站"
-    },
-    {
       "key": "天涯",
       "name": "天涯",
       "type": 1,
@@ -2297,48 +2296,6 @@
       "_health": "healthy",
       "_checked_at": "2026-09-29T00:40:11",
       "_latency_ms": 988,
-      "_level": "L3",
-      "_source": null,
-      "_type": "综合-采集站"
-    },
-    {
-      "key": "索尼",
-      "name": "影视 • 索尼[直连]",
-      "type": 0,
-      "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
-      "searchable": 0,
-      "categories": [
-        "动作片",
-        "喜剧片",
-        "爱情片",
-        "科幻片",
-        "恐怖片",
-        "剧情片",
-        "战争片",
-        "国产剧",
-        "欧美剧",
-        "港剧",
-        "台剧",
-        "韩剧",
-        "日剧",
-        "泰剧",
-        "纪录片",
-        "海外剧",
-        "大陆综艺",
-        "港台综艺",
-        "日韩综艺",
-        "欧美综艺",
-        "国产动漫",
-        "日韩动漫",
-        "欧美动漫",
-        "港台动漫",
-        "海外动漫",
-        "影视解说"
-      ],
-      "group": "综合-采集站",
-      "_health": "healthy",
-      "_checked_at": "2026-09-30T01:53:05",
-      "_latency_ms": 753,
       "_level": "L3",
       "_source": null,
       "_type": "综合-采集站"
@@ -2489,6 +2446,22 @@
       "_type": "综合-采集站"
     },
     {
+      "name": "ckzyCK资源",
+      "key": "11CK2",
+      "type": 1,
+      "api": "https://ckzy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "综合-采集站",
+      "_health": "healthy",
+      "_checked_at": "2026-09-29T01:56:22",
+      "_latency_ms": 430,
+      "_level": "L3",
+      "_source": null,
+      "_type": "综合-采集站"
+    },
+    {
       "key": "155zy.com",
       "name": "♥155(直连)",
       "type": 1,
@@ -2596,36 +2569,6 @@
       "_health": "healthy",
       "_checked_at": "2026-09-28T02:06:31",
       "_latency_ms": 664,
-      "_level": "L3",
-      "_source": null,
-      "_type": "综合-采集站"
-    },
-    {
-      "key": "如意资源",
-      "name": "🌼如意┃影视🌼",
-      "type": 1,
-      "api": "http://cj.rycjapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "group": "综合-采集站",
-      "_health": "healthy",
-      "_checked_at": "2026-09-29T01:56:22",
-      "_latency_ms": 1202,
-      "_level": "L3",
-      "_source": null,
-      "_type": "综合-采集站"
-    },
-    {
-      "key": "jkunzy.com",
-      "name": "💕jkun(直连)",
-      "type": 1,
-      "api": "https://jkunzyapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "filterable": 1,
-      "group": "综合-采集站",
-      "_health": "healthy",
-      "_checked_at": "2026-09-29T01:56:22",
-      "_latency_ms": 432,
       "_level": "L3",
       "_source": null,
       "_type": "综合-采集站"
@@ -3557,23 +3500,6 @@
       "_type": "综合-蜘蛛源"
     },
     {
-      "key": "c",
-      "name": "🚫请勿相信片中广告小心上当受骗！",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "ext": "",
-      "group": "综合-蜘蛛源",
-      "_health": "healthy",
-      "_checked_at": "2026-10-02 12:15:33",
-      "_latency_ms": 1340,
-      "_level": "C5",
-      "_source": null,
-      "_type": "综合-蜘蛛源"
-    },
-    {
       "key": "GZAPP",
       "name": "瓜子｜APP",
       "type": 3,
@@ -3860,36 +3786,6 @@
       "_level": "C3",
       "_source": null,
       "_type": "综合-网盘"
-    },
-    {
-      "key": "七猫短剧",
-      "name": "七猫 • 短剧",
-      "type": 3,
-      "api": "csp_ShortQimao",
-      "genre": "shortdrama",
-      "group": "短剧",
-      "searchable": 1,
-      "_health": "healthy",
-      "_checked_at": "2026-10-02 12:15:33",
-      "_latency_ms": 1988,
-      "_level": "C5",
-      "_source": null,
-      "_type": "短剧"
-    },
-    {
-      "key": "好看短剧",
-      "name": "好看 • 短剧",
-      "type": 3,
-      "api": "csp_ShortHaokan",
-      "genre": "shortdrama",
-      "group": "短剧",
-      "searchable": 1,
-      "_health": "healthy",
-      "_checked_at": "2026-10-02 12:15:33",
-      "_latency_ms": 31435,
-      "_level": "C5",
-      "_source": null,
-      "_type": "短剧"
     },
     {
       "key": "csp_Jbdj",
