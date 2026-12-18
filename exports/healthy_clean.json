@@ -577,6 +577,11 @@
       "url": "http://home.jundie.top:666/jiexi.php?url="
     },
     {
+      "name": "随便2",
+      "type": 1,
+      "url": "https://www.nfjx.xyz/home/api?type=ys&uid=5767995&key=ijkmovxDEHIJPQRW69&url="
+    },
+    {
       "name": "A6",
       "type": 0,
       "url": "https://pl.a6club.com/player/analysis.php?v="
@@ -825,11 +830,6 @@
           "乐视视频"
         ]
       }
-    },
-    {
-      "name": "线路2",
-      "type": 1,
-      "url": "https://player.gimy.bot/u/parse.php?url="
     },
     {
       "name": "线路5",
@@ -1640,24 +1640,195 @@
       "url": "https://www.pangujiexi.cc/jiexi.php?url="
     },
     {
-      "name": "-听乐-",
-      "type": 0,
-      "url": "https://jx.dj6u.com/?url="
-    },
-    {
-      "name": "冰哲",
+      "name": "tkys",
       "type": 1,
-      "url": "https://jx.bingzhe.wang/api/v1/tvbox/parse?key=Rjb9UE4d4So4XY&url="
+      "url": "https://rx.bt5v.com/json/jsonindex.php/?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "sohu",
+          "搜狐",
+          "letv",
+          "乐视",
+          "mgtv",
+          "芒果",
+          "rx",
+          "ltnb",
+          "bilibili",
+          "1905",
+          "xigua"
+        ]
+      }
     },
     {
-      "name": "ovvo",
+      "name": "2-小猫咪",
       "type": 0,
-      "url": "https://json.ovvo.pro/jx.php?url="
+      "url": "http://player.xmmi.xyz/player/?url="
     },
     {
-      "name": "dytt",
+      "name": "ğŸ’‹Soä¸¶",
       "type": 0,
-      "url": "https://vip.dyttzyplay.com/?url="
+      "url": "https://tljiaqing.nde.tw/m3u8/?url="
+    },
+    {
+      "name": "万能",
+      "url": "https://json.legendwhb.cn/llq/?url=",
+      "type": 0,
+      "ext": {
+        "flag": [
+          "qiyi",
+          "imgo",
+          "爱奇艺",
+          "奇艺",
+          "qq",
+          "腾讯",
+          "youku",
+          "优酷",
+          "pptv",
+          "PPTV",
+          "letv",
+          "乐视",
+          "leshi",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩",
+          "mgtv",
+          "芒果",
+          "sohu",
+          "xigua",
+          "fun",
+          "风行"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0"
+        }
+      },
+      "header": {
+        "User-Agent": "Mozilla/5.0"
+      }
+    },
+    {
+      "name": "Fosi",
+      "url": "https://play.fositv.com/?url=",
+      "type": 0,
+      "ext": {
+        "flag": [
+          "qiyi",
+          "imgo",
+          "爱奇艺",
+          "奇艺",
+          "qq",
+          "腾讯",
+          "youku",
+          "优酷",
+          "pptv",
+          "PPTV",
+          "letv",
+          "乐视",
+          "leshi",
+          "bilibili",
+          "哔哩哔哩",
+          "哔哩",
+          "mgtv",
+          "芒果",
+          "sohu",
+          "xigua",
+          "fun",
+          "风行"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0"
+        }
+      },
+      "header": {
+        "User-Agent": "Mozilla/5.0"
+      }
+    },
+    {
+      "name": "👉测试解析👈",
+      "type": 1,
+      "url": "http://php.xuan666.icu/高兴/api8.php?url=",
+      "ext": {
+        "flag": [
+          "味精4K",
+          "mgtv",
+          "qq"
+        ],
+        "header": {
+          "User-Agent": "okhttp/4.9.1"
+        }
+      }
+    },
+    {
+      "name": "qiao",
+      "type": 1,
+      "url": "https://www.qiaoji8.com/tvbox/neibu.php?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "腾讯",
+          "qiyi",
+          "爱奇艺",
+          "奇艺",
+          "youku",
+          "优酷",
+          "tucheng",
+          "sohu",
+          "搜狐",
+          "letv",
+          "乐视",
+          "mgtv",
+          "芒果",
+          "tnmb",
+          "seven",
+          "yzm",
+          "aliyun",
+          "RJuMao",
+          "bilibili",
+          "1905",
+          "xinvip",
+          "XAL",
+          "qiqi",
+          "XALS",
+          "YuMi-vip"
+        ]
+      }
+    },
+    {
+      "name": "GGTV自用",
+      "type": 1,
+      "url": "https://play.fuqizhishi.com/qunyou/API.php?appkey=Qqun493192284zhuanyongqingwushangchuanwangluochuanbo&url="
+    },
+    {
+      "name": "GGTV聚合",
+      "type": 1,
+      "url": "https://play.fuqizhishi.com/xiaobai/API.php?appkey=ganggang&url="
+    },
+    {
+      "name": "解析27",
+      "type": 1,
+      "url": "https://www.administratorw.com/video.php?url="
+    },
+    {
+      "name": "听乐",
+      "url": "https://jx.dj6u.com/?url=",
+      "type": 1
+    },
+    {
+      "name": "维多",
+      "url": "https://jx.ivito.cn/?url=",
+      "type": 0
+    },
+    {
+      "name": "官方",
+      "type": 1,
+      "url": "https://google.com/api/?url="
     }
   ],
   "ad": [
@@ -1689,8 +1860,8 @@
   "tihuan": [
     "cnzz.com"
   ],
-  "version": "2026-12-17-b1",
-  "updated_at": "2026-12-17T08:50:58+08:00",
+  "version": "2026-12-18-b1",
+  "updated_at": "2026-12-18T06:45:57+08:00",
   "sites": [
     {
       "key": "金鷹网",
@@ -2236,22 +2407,6 @@
       "searchable": 1,
       "search": 1,
       "quickSearch": 1,
-      "api": "https://xingba222.com/api.php/provide/vod",
-      "key": "杏吧",
-      "type": 1,
-      "name": "[137ms|zy] 🍊杏吧",
-      "group": "综合-采集站",
-      "_health": "healthy",
-      "_checked_at": "2026-09-28T02:06:31",
-      "_latency_ms": 538,
-      "_level": "L3",
-      "_source": null,
-      "_type": "综合-采集站"
-    },
-    {
-      "searchable": 1,
-      "search": 1,
-      "quickSearch": 1,
       "api": "https://www.jingpinx.com//api.php/provide/vod/",
       "key": "精品",
       "type": 1,
@@ -2756,6 +2911,28 @@
       "_type": "综合-蜘蛛源"
     },
     {
+      "key": "蓝鹰",
+      "name": "蓝鹰 • APP",
+      "type": 3,
+      "api": "csp_AppQi",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "url": "http://103.217.190.91:5566",
+        "dataKey": "hagYExMdMkeWfemK",
+        "dataIv": "hagYExMdMkeWfemK",
+        "init": "initV122",
+        "ua": "okhttp/3.10.0"
+      },
+      "group": "综合-蜘蛛源",
+      "_health": "healthy",
+      "_checked_at": "2026-10-02 12:15:33",
+      "_latency_ms": 790,
+      "_level": "C3",
+      "_source": null,
+      "_type": "综合-蜘蛛源"
+    },
+    {
       "key": "Rebo",
       "name": "🍓┆热播┆APP",
       "type": 3,
@@ -2807,6 +2984,30 @@
       "_checked_at": "2026-10-02 12:15:33",
       "_latency_ms": 1157,
       "_level": "C3",
+      "_source": null,
+      "_type": "综合-蜘蛛源"
+    },
+    {
+      "key": "布布",
+      "name": "布布 • APP",
+      "type": 3,
+      "api": "csp_YunDuo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "host": "https://323433ssdfd.top",
+        "finger": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
+        "aid": "com.web.player",
+        "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
+        "client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
+        "sign": "ddtvf65f3a83d6d9ad6f"
+      },
+      "group": "综合-蜘蛛源",
+      "_health": "healthy",
+      "_checked_at": "2026-10-02 12:15:33",
+      "_latency_ms": 2855,
+      "_level": "C5",
       "_source": null,
       "_type": "综合-蜘蛛源"
     },
@@ -3602,6 +3803,36 @@
       "_level": "C3",
       "_source": null,
       "_type": "综合-网盘"
+    },
+    {
+      "key": "七猫短剧",
+      "name": "七猫 • 短剧",
+      "type": 3,
+      "api": "csp_ShortQimao",
+      "genre": "shortdrama",
+      "group": "短剧",
+      "searchable": 1,
+      "_health": "healthy",
+      "_checked_at": "2026-10-02 12:15:33",
+      "_latency_ms": 1988,
+      "_level": "C5",
+      "_source": null,
+      "_type": "短剧"
+    },
+    {
+      "key": "好看短剧",
+      "name": "好看 • 短剧",
+      "type": 3,
+      "api": "csp_ShortHaokan",
+      "genre": "shortdrama",
+      "group": "短剧",
+      "searchable": 1,
+      "_health": "healthy",
+      "_checked_at": "2026-10-02 12:15:33",
+      "_latency_ms": 31435,
+      "_level": "C5",
+      "_source": null,
+      "_type": "短剧"
     },
     {
       "key": "csp_Jbdj",
