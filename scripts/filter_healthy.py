@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import json, re, urllib.request, os
 
-UPSTREAM = "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/exports/healthy.json"
+UPSTREAM = "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/dist/ecosystems/yingcang/video-recommended.json"
 OUTPUT = "exports/healthy_clean.json"
 LIVE_URL = "https://iptv.zsdc.eu.org/udpxy/192.168.1.1:4022"
 
